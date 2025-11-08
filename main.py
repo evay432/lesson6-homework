@@ -18,9 +18,9 @@ except ValueError:
     print("Помилка: введене значення не можна перетворити в число!")
 
 try:
-    file_path = input("Введіть шлях до файлу: ")
-    with open(file_path, "r", encoding="utf-8") as file:
-        content = file.read()
-        print("Вміст файлу:\n", content)
+    path = input("Введіть шлях до файлу: ")
+    file = open(path, "r")
+    print(file.read())
+    file.close()
 except FileNotFoundError:
     print("Помилка: файл не знайдено!")
